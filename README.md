@@ -1,6 +1,8 @@
-# no-linkedin
-
+# Lockedin
 Tiny script to block or unblock LinkedIn and Instagram across all browsers on macOS by editing `/etc/hosts`.
+
+## How it works: 
+Redirect all variations of those domains to a random fake IP (localhost in this case)
 
 ## Commands
 
